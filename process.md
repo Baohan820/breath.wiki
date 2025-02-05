@@ -1,5 +1,5 @@
 1. 基本步骤：reref--filt 0.1-30hz 50hz--resample--markR
-2. 去伪迹：fieldtrip 三标准EEG recordings were carefully checked for any remaining
+2. 去伪迹：ICA去除眼电心电运动成分--fieldtrip 三标准EEG recordings were carefully checked for any remaining
  artefacts utilising a semiautomatic raw data inspection tool of which
  the maximum allowed gradient voltage step was set at 50 μV/ms, the
  maximal allowed differences of values in intervals was set at 100 μV
